@@ -1,0 +1,5 @@
+{
+    "welcome": "Bienvenue sur notre API",
+    "login_success": "Connexion réussie",
+    "login_error":"Nom d'utilisateur ou mot de passe invalide"
+}

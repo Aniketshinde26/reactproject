@@ -1,0 +1,17 @@
+{
+    "name": "google-oauth-session",
+    "version": "1.0.0",
+    "description": "Google OAuth 2.0 authentication using Node.js with sessions",
+    "main": "server.js",
+    "scripts": {
+      "start": "node server.js"
+    },
+    "dependencies": {
+      "cookie-parser": "^1.4.6",
+      "dotenv": "^16.3.1",
+      "express": "^4.18.2",
+      "express-session": "^1.17.3",
+      "googleapis": "^133.0.0"
+    }
+  }
+  

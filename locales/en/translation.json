@@ -1,0 +1,5 @@
+{
+  "welcome": "Welcome to our API",
+  "login_success": "Login successful",
+  "login_error": "Invalid username or password"
+}
