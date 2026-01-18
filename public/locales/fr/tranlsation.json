@@ -1,0 +1,12 @@
+    
+   {
+    "create_account": "Créer un compte",
+    "username": "Nom d'utilisateur",
+    "password": "Mot de passe",
+    "register": "S'inscrire",
+    "already_have_account": "Vous avez déjà un compte ?",
+    "login": "Connexion",
+    "registration_success": "Inscription réussie ! Redirection vers la connexion...",
+    "registration_failed": "Échec de l'inscription !"
+  }
+  

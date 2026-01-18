@@ -1,0 +1,11 @@
+{
+    "create_account": "Create an Account",
+    "username": "Username",
+    "password": "Password",
+    "register": "Register",
+    "already_have_account": "Already have an account?",
+    "login": "Login",
+    "registration_success": "Registration successful! Redirecting to login...",
+    "registration_failed": "Registration failed!"
+  }
+  
